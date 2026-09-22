@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "Alert",
+    "icon": "logo-apple-appstore",
+    "ruta": "/alert"
+  },
+  {
+    "nombre": "Action Sheet",
+    "icon": "american-football",
+    "ruta": "/action-sheet"
+  },
+  {
+    "nombre": "Avatar",
+    "icon": "beaker",
+    "ruta": "/avatar"
+  },
+  {
+    "nombre": "Grid y Buttons",
+    "icon": "grid",
+    "ruta": "/grid-buttons"
+  }
+]
