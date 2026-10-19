@@ -1,0 +1,174 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar color="secondary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">Grid y Buttons</ion-title>
+    <ion-buttons slot="end">
+      <ion-button color="danger">
+        <ion-icon slot="icon-only" name="heart"/>
+      </ion-button>
+      <ion-button color="warning">
+        <ion-icon slot="icon-only" name="star"/>
+      </ion-button>
+      <ion-menu-toggle menu="primer-menu">
+        <ion-avatar>
+          <img src="/assets/images/logo-menu.png" alt="logo">
+        </ion-avatar>
+      </ion-menu-toggle>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+
+<ion-content class="ion-padding">
+
+  <h2><ion-text color="primary">BOTONES</ion-text></h2>
+  <h2>Expand y Size</h2>
+  <h4><strong>Expand: </strong>Full o Block</h4>
+  <h4><strong>Size: </strong>Large, Small o Default</h4>
+  <ion-grid>
+    <ion-row>
+      <ion-col size="5">
+        <ion-button expand="full" size="small">FULL S</ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button expand="full" size="default">FULL D</ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button expand="full" size="large">FULL L</ion-button>
+      </ion-col>
+      <ion-col size="5">
+        <ion-button expand="block" size="small">BLOCK S</ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button expand="block" size="default">BLOCK D</ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button expand="block" size="large">BLOCK L</ion-button>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <h2>FILL</h2>
+  <h4><strong>Fill: </strong>Solid, Outline o Clear</h4>
+  <ion-grid>
+    <ion-row>
+      <ion-col>
+        <ion-button fill="solid" color="secondary"
+                    routerLink="/alert">SOLID</ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button fill="outline" color="tertiary"
+                    routerLink="/action-sheet">Outline</ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button fill="clear" color="success"
+                    routerLink="/avatar">Clear</ion-button>
+      </ion-col>
+
+    </ion-row>
+  </ion-grid>
+
+  <h2>Shape</h2>
+  <h4><strong>Shape: </strong>Round</h4>
+  <ion-grid>
+    <ion-row>
+      <ion-col>
+        <ion-button shape="round" color="secondary">ROUND</ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button color="tertiary">DEFAULT</ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button shape="round" color="danger">
+          <ion-icon name="heart" slot="icon-only"></ion-icon>
+        </ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button color="danger">
+          <ion-icon name="heart" slot="icon-only"></ion-icon>
+        </ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button shape="round" color="danger">
+          <ion-icon name="heart" ></ion-icon>
+        </ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button color="danger">
+          <ion-icon name="heart" ></ion-icon>
+          <ion-label>HEART</ion-label>
+        </ion-button>
+      </ion-col>
+      <ion-col>
+        <ion-button shape="round" color="danger">
+          <ion-icon name="heart" ></ion-icon>
+          <ion-label>HEART</ion-label>
+        </ion-button>
+      </ion-col>
+
+    </ion-row>
+  </ion-grid>
+
+
+  <ion-grid [fixed]="true">
+    <ion-row>
+      @for (column of [1,2,3,4,5,6]; track $index){
+        <ion-col>
+          Item{{$index+1}}
+        </ion-col>
+      }
+    </ion-row>
+  </ion-grid>
+
+  <h2>GRID RESPONSIVE</h2>
+  <ion-grid [fixed]="true">
+    <ion-row>
+      @for (column of [1,2,3,4,5,6,7,8,9,10,11,12]; track $index){
+        <ion-col size="12" size-sm="6" size-md="4"
+                 size-lg="3" size-xl="2">
+          <ion-card>
+            <img src="assets/shapes.svg" alt="">
+            <ion-card-header>
+              <ion-card-title>Title</ion-card-title>
+              <ion-card-subtitle>Subtitle</ion-card-subtitle>
+            </ion-card-header>
+            <ion-card-content>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              A, ab architecto dignissimos eaque eius et facere illo
+              impedit labore laudantium necessitatibus
+              nesciunt nihil officia, qui quia quod sed tempore ut!
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+      }
+    </ion-row>
+  </ion-grid>
+
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+</ion-content>

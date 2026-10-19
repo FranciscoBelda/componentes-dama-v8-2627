@@ -1,0 +1,47 @@
+<app-header titulo="FAB"/>
+
+<ion-content class="ion-padding">
+
+  <ion-list>
+    @for (item of data; track $index){
+      <ion-item>
+        <ion-label>Item {{$index}}</ion-label>
+      </ion-item>
+    }
+  </ion-list>
+
+  <ion-fab slot="fixed" horizontal="end" vertical="bottom">
+    <ion-fab-button color="success">
+      <ion-icon name="add"></ion-icon>
+    </ion-fab-button>
+    <ion-fab-list side="top">
+        <ion-fab-button>
+          <ion-icon color="youtube" name="logo-youtube"></ion-icon>
+        </ion-fab-button>
+        <ion-fab-button>
+          <ion-icon name="logo-instagram"></ion-icon>
+        </ion-fab-button>
+        <ion-fab-button href="http://www.github.com/franciscobelda" target="_blank">
+          <ion-icon name="logo-github"></ion-icon>
+        </ion-fab-button>
+    </ion-fab-list>
+    <ion-fab-list side="start">
+        <ion-fab-button>
+          <ion-icon name="logo-google"></ion-icon>
+        </ion-fab-button>
+        <ion-fab-button>
+          <ion-icon name="logo-tiktok"></ion-icon>
+        </ion-fab-button>
+        <ion-fab-button>
+          <ion-icon name="logo-xbox"></ion-icon>
+        </ion-fab-button>
+    </ion-fab-list>
+  </ion-fab>
+
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar color="secondary">
+    <ion-title class="ion-text-center">Esto es un footer</ion-title>
+  </ion-toolbar>
+</ion-footer>

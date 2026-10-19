@@ -1,0 +1,24 @@
+<app-header [titulo]="titulo() || 'Alert'"/>
+
+<ion-content class="ion-padding">
+
+  <ion-button id="abrir-alert" expand="block" color="secondary">Abrir Alert</ion-button>
+
+  <ion-alert trigger="abrir-alert" header="Título del Alert"
+             subHeader="Subtítulo del Alert"
+             message="Mensaje del Alert"
+             [buttons]="botonesAlert"></ion-alert>
+
+  <ion-button id="abrir-input" expand="block" color="tertiary">Abrir INPUT</ion-button>
+
+  <ion-alert trigger="abrir-input" header="Escribe tu nombre"
+             [inputs]="inputsAlert"
+             [buttons]="botonesInput"></ion-alert>
+
+  <ion-button id="abrir-radio" expand="block" [color]="color()">Abrir RADIO</ion-button>
+
+  <ion-alert trigger="abrir-radio" header="Selecciona un color"
+             [inputs]="inputsRadio"
+             [buttons]="botonesRadio"></ion-alert>
+
+</ion-content>

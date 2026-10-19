@@ -18,5 +18,35 @@
     "nombre": "Grid y Buttons",
     "icon": "grid",
     "ruta": "/grid-buttons"
+  },
+  {
+    "nombre": "Cards",
+    "icon": "card",
+    "ruta": "/card"
+  },
+  {
+    "nombre": "FAB",
+    "icon": "car",
+    "ruta": "/fab"
+  },
+  {
+    "nombre": "Slides",
+    "icon": "albums",
+    "ruta": "/slides"
+  },
+  {
+    "nombre": "Slides 2",
+    "icon": "ellipsis-horizontal-outline",
+    "ruta": "/slides2"
+  },
+  {
+    "nombre": "Listas",
+    "icon": "list",
+    "ruta": "/list"
+  },
+  {
+    "nombre": "Infinite Scroll",
+    "icon": "infinite",
+    "ruta": "/infinite-scroll"
   }
 ]

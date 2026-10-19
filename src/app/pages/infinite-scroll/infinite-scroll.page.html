@@ -1,0 +1,19 @@
+<app-header titulo="Infinite Scroll"/>
+
+<ion-content class="ion-padding">
+
+  <ion-list>
+    @for (item of dataShow; track $index){
+      <ion-item>
+        Item {{$index}}
+      </ion-item>
+    }
+  </ion-list>
+
+  <ion-infinite-scroll threshold="15%"
+                       (ionInfinite)="loadMore($event)">
+    <ion-infinite-scroll-content loadingSpinner="crescent"
+                                 loadingText="Cargando..."></ion-infinite-scroll-content>
+  </ion-infinite-scroll>
+
+</ion-content>

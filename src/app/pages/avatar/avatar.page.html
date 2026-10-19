@@ -1,0 +1,108 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar color="secondary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">Avatar</ion-title>
+    <ion-buttons slot="end">
+      <ion-avatar>
+        <img src="assets/images/chibi.jpg" alt="">
+      </ion-avatar>
+      <ion-menu-toggle menu="primer-menu">
+        <ion-avatar>
+          <img src="/assets/images/logo-menu.png" alt="logo">
+        </ion-avatar>
+      </ion-menu-toggle>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <h2>Chips</h2>
+  @for (chip of [1,2,3,4,5,6,7,8]; track $index){
+    <ion-chip color="success">
+      <ion-avatar>
+        <img src="assets/images/chibi.jpg" alt="">
+      </ion-avatar>
+      <ion-label>Chibi</ion-label>
+    </ion-chip>
+  }
+
+  <h2>Listas</h2>
+  <ion-list>
+    <ion-list-header>Avatar Start</ion-list-header>
+    @for (item of [1,2,3,4]; track $index){
+      <ion-item>
+        <ion-avatar slot="start">
+          <img src="assets/images/chibi.jpg" alt="">
+        </ion-avatar>
+        <ion-label>Chibi {{$index}}</ion-label>
+      </ion-item>
+    }
+  </ion-list>
+
+  <ion-list>
+    <ion-list-header>Avatar End</ion-list-header>
+    @for (item of [1,2,3,4]; track $index){
+      <ion-item color="medium">
+        <ion-avatar slot="end">
+          <img src="assets/images/chibi.jpg" alt="">
+        </ion-avatar>
+        <ion-label>Chibi {{$index}}</ion-label>
+      </ion-item>
+    }
+  </ion-list>
+  <ion-list>
+    <ion-list-header>Thumbnail Start</ion-list-header>
+    @for (item of [1,2,3,4]; track $index){
+      <ion-item color="tertiary">
+        <ion-thumbnail slot="start">
+          <img src="assets/images/chibi.jpg" alt="">
+        </ion-thumbnail>
+        <ion-label>Chibi {{$index}}</ion-label>
+      </ion-item>
+    }
+  </ion-list>
+
+  <ion-list>
+    <ion-list-header>Thumbnail End</ion-list-header>
+    @for (item of [1,2,3,4]; track $index){
+      <ion-item color="secondary">
+        <ion-thumbnail slot="end">
+          <img src="assets/images/chibi.jpg" alt="">
+        </ion-thumbnail>
+        <ion-label>Chibi {{$index}}</ion-label>
+      </ion-item>
+    }
+  </ion-list>
+
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>dd
+</ion-content>

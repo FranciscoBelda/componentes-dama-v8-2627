@@ -1,0 +1,23 @@
+<app-header titulo="Slides 2"/>
+
+<ion-content class="ion-padding">
+
+  <swiper-container [slidesPerView]="4.5">
+    @for (el of ['Chibi1','Chibi2','Chibi3','Chibi4','Chibi5','Chibi6','Chibi7','Chibi8','Chibi9',]; track $index){
+      <swiper-slide>
+        <ion-avatar class="ion-avatar">
+          <img src="assets/images/chibi.jpg" alt="">
+        </ion-avatar>
+        <ion-label>
+          <p class="ion-text-center">{{el}}</p>
+        </ion-label>
+      </swiper-slide>
+    }
+  </swiper-container>
+
+  <h2>Página de Slides</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+    Amet asperiores autem beatae consequuntur, dicta excepturi
+    fugiat harum illum molestiae, nemo obcaecati quidem recusandae,
+    repudiandae sequi sit soluta tempora temporibus voluptates?</p>
+</ion-content>

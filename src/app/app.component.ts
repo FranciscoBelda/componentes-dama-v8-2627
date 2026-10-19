@@ -2,7 +2,19 @@ import { Component } from '@angular/core';
 import { IonApp, IonRouterOutlet } from '@ionic/angular';
 import {MenuComponent} from "./components/menu/menu.component";
 import {addIcons} from "ionicons";
-import {americanFootball, beaker, card, grid, logoAppleAppstore} from "ionicons/icons";
+import {
+  albums,
+  americanFootball,
+  beaker,
+  car,
+  card,
+  ellipsisHorizontalOutline,
+  grid, infinite,
+  list,
+  logoAppleAppstore
+} from "ionicons/icons";
+import {register} from "swiper/element/bundle";
+register();
 
 @Component({
   selector: 'app-root',
@@ -11,6 +23,8 @@ import {americanFootball, beaker, card, grid, logoAppleAppstore} from "ionicons/
 })
 export class AppComponent {
   constructor() {
-    addIcons({card, beaker, americanFootball, logoAppleAppstore, grid})
+    addIcons({card, car, albums, beaker, americanFootball,
+      logoAppleAppstore, grid,ellipsisHorizontalOutline,
+    list, infinite});
   }
 }
