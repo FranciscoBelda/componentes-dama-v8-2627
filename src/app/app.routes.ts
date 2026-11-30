@@ -80,5 +80,21 @@ export const routes: Routes = [
         loadComponent: () => import('./pages/card/card.page').then( m => m.CardPage)
       }
     ]
+  },  {
+    path: 'refresher-skeleton',
+    loadComponent: () => import('./pages/refresher-skeleton/refresher-skeleton.page').then( m => m.RefresherSkeletonPage)
   },
+  {
+    path: 'accordion',
+    loadComponent: () => import('./pages/accordion/accordion.page').then( m => m.AccordionPage)
+  },
+  {
+    path: 'popover',
+    loadComponent: () => import('./pages/popover/popover.page').then( m => m.PopoverPage)
+  },
+  {
+    path: 'popover-data',
+    loadComponent: () => import('./pages/popover-data/popover-data.page').then( m => m.PopoverDataPage)
+  },
+
 ];

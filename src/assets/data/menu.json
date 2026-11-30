@@ -63,5 +63,20 @@
     "nombre": "Tabs",
     "icon": "cog",
     "ruta": "/tabs"
+  },
+  {
+    "nombre": "Refresher y Skeleton",
+    "icon": "arrow-down-circle-outline",
+    "ruta": "/refresher-skeleton"
+  },
+  {
+    "nombre": "Accordion",
+    "icon": "layers-outline",
+    "ruta": "/accordion"
+  },
+  {
+    "nombre": "Popover",
+    "icon": "flame",
+    "ruta": "/popover"
   }
 ]

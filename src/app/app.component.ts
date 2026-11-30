@@ -4,12 +4,12 @@ import {MenuComponent} from "./components/menu/menu.component";
 import {addIcons} from "ionicons";
 import {
   albums,
-  americanFootball,
+  americanFootball, arrowDownCircleOutline,
   beaker,
   car,
   card, cog,
-  ellipsisHorizontalOutline,
-  grid, infinite, infiniteOutline,
+  ellipsisHorizontalOutline, flame,
+  grid, infinite, infiniteOutline, layersOutline,
   list,
   logoAppleAppstore, phonePortrait
 } from "ionicons/icons";
@@ -26,6 +26,7 @@ export class AppComponent {
   constructor() {
     addIcons({card, car, albums, beaker, americanFootball,
       logoAppleAppstore, grid,ellipsisHorizontalOutline,
-    list, infinite, infiniteOutline, phonePortrait, cog});
+    list, infinite, infiniteOutline, phonePortrait, cog, arrowDownCircleOutline,
+    layersOutline, flame});
   }
 }

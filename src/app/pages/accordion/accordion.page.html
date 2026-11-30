@@ -1,0 +1,84 @@
+<app-header titulo="Accordion"/>
+
+<ion-content class="ion-padding">
+
+  <ion-accordion-group (ionChange)="accordionClick($event)">
+    <ion-accordion value="first">
+      <ion-item slot="header" color="light">
+        <ion-label>First</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">
+        <ion-card>
+          <ion-card-title>First Content</ion-card-title>
+          <ion-card-content>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet consequatur debitis facere, facilis fugiat
+            iusto molestiae repudiandae? Autem dolorem est, libero magnam natus nulla omnis! Iste non saepe vero
+            voluptates!
+          </ion-card-content>
+        </ion-card>
+      </div>
+    </ion-accordion>
+    <ion-accordion value="second">
+      <ion-item slot="header" color="light">
+        <ion-label>Second</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">
+        <ion-card>
+          <ion-card-title>Second Content</ion-card-title>
+          <ion-card-content>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque error illo incidunt molestiae nam neque
+            repudiandae vero voluptatum? Amet cumque dolorem eum excepturi fuga nobis sit voluptates? Hic, nobis, quia?
+          </ion-card-content>
+        </ion-card>
+      </div>
+    </ion-accordion>
+    <ion-accordion value="third">
+      <ion-item slot="header" color="light">
+        <ion-label>Third</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">
+        <ion-card>
+          <ion-card-title>Third Content</ion-card-title>
+          <ion-card-content>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam, magnam, molestiae. Aliquid beatae
+            blanditiis deleniti dolores ducimus eaque est incidunt itaque iusto, molestias nam sed sequi sit tempore ut
+            vitae.
+          </ion-card-content>
+        </ion-card>
+      </div>
+    </ion-accordion>
+
+  </ion-accordion-group>
+
+  <h2 #listenerOut></h2>
+
+  <ion-grid>
+    <ion-row>
+      <ion-col size="8">
+        <ion-accordion-group (ionChange)="optionSelected($event)">
+          <ion-accordion value="A" toggleIcon="caret-down-circle" toggleIconSlot="start">
+            <ion-item slot="header" color="secondary">
+              <ion-label>Accordion A</ion-label>
+            </ion-item>
+            <div slot="content" class="ion-padding animate__animated animate__bounceIn">Content A</div>
+          </ion-accordion>
+          <ion-accordion value="B" toggleIcon="caret-down-circle" toggleIconSlot="start">
+            <ion-item slot="header" color="secondary">
+              <ion-label>Accordion B</ion-label>
+            </ion-item>
+            <div slot="content" class="ion-padding animate__animated animate__bounceIn">Content B</div>
+          </ion-accordion>
+          <ion-accordion value="C" toggleIcon="caret-down-circle" toggleIconSlot="start">
+            <ion-item slot="header" color="secondary">
+              <ion-label>Accordion C</ion-label>
+            </ion-item>
+            <div slot="content" class="ion-padding animate__animated animate__bounceIn">Content C</div>
+          </ion-accordion>
+        </ion-accordion-group>
+      </ion-col>
+      <ion-col size="4">
+        <h2 class="ion-text-center ion-display-flex ion-align-items-center">{{option()}}</h2>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>

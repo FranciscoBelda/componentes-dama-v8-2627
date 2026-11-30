@@ -1,0 +1,46 @@
+<app-header titulo="Refresher y Skeleton"/>
+
+<ion-content class="ion-padding">
+
+  <ion-refresher slot="fixed" (ionRefresh)="doRefresh($event)">
+    <ion-refresher-content></ion-refresher-content>
+  </ion-refresher>
+
+  @if (items().length === 0) {
+    <h4 class="ion-text-center animate__animated animate__fadeIn  animate__delay-1s ">Arrastre hacia abajo para recargar</h4>
+  } @else if (items().length > 0 && skeleton()) {
+    <ion-list class="animate__animated animate__fadeInLeft">
+      @for (i of items(); track $index) {
+        <ion-item>
+          <ion-thumbnail slot="start">
+            <img src="assets/shapes.svg" alt="">
+          </ion-thumbnail>
+          <ion-label>
+
+            Item {{ $index }}
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque, earum eveniet ipsam itaque magni
+              praesentium quam quos reiciendis rerum? Ad cupiditate distinctio est incidunt maiores quasi recusandae
+              reprehenderit tempora unde.</p>
+          </ion-label>
+        </ion-item>
+      }
+    </ion-list>
+  } @else if (items().length > 0 && !skeleton()) {
+    <ion-list class="animate__animated animate__fadeInLeft">
+      @for (i of items(); track $index) {
+        <ion-item>
+          <ion-thumbnail>
+            <ion-skeleton-text [animated]="true"></ion-skeleton-text>
+          </ion-thumbnail>
+          <ion-label>
+            <ion-skeleton-text [animated]="true"></ion-skeleton-text>
+            <p><ion-skeleton-text [animated]="true"></ion-skeleton-text></p>
+            <p><ion-skeleton-text [animated]="true"></ion-skeleton-text></p>
+            <p><ion-skeleton-text [animated]="true"></ion-skeleton-text></p>
+          </ion-label>
+        </ion-item>
+      }
+    </ion-list>
+  }
+
+</ion-content>
