@@ -7,11 +7,11 @@ import {
   americanFootball,
   beaker,
   car,
-  card,
+  card, cog,
   ellipsisHorizontalOutline,
-  grid, infinite,
+  grid, infinite, infiniteOutline,
   list,
-  logoAppleAppstore
+  logoAppleAppstore, phonePortrait
 } from "ionicons/icons";
 import {register} from "swiper/element/bundle";
 register();
@@ -22,9 +22,10 @@ register();
   imports: [IonApp, IonRouterOutlet, MenuComponent],
 })
 export class AppComponent {
+
   constructor() {
     addIcons({card, car, albums, beaker, americanFootball,
       logoAppleAppstore, grid,ellipsisHorizontalOutline,
-    list, infinite});
+    list, infinite, infiniteOutline, phonePortrait, cog});
   }
 }

@@ -1,0 +1,82 @@
+<app-header titulo="Modal de {{usuario.nombre}}"/>
+
+<ion-content class="ion-padding">
+
+  <h3>{{message()}}</h3>
+  <ion-button id="abrir-modal"
+              expand="block"
+              shape="round">Abrir modal</ion-button>
+
+  <ion-item-divider></ion-item-divider>
+
+  <p><strong>Nombre: </strong>{{usuario.nombre}}</p>
+  <p><strong>Email: </strong>{{usuario.email}}</p>
+  <p><strong>Ciudad: </strong>{{usuario.ciudad}}</p>
+
+  <ion-modal trigger="abrir-modal"
+             (willDismiss)="onWillDismiss($event)">
+    <ng-template>
+      <ion-header>
+        <ion-toolbar>
+          <ion-buttons slot="start">
+            <ion-button (click)="cancel()">Cancel</ion-button>
+          </ion-buttons>
+          <ion-title>Bienvenido {{usuario.nombre}}</ion-title>
+        </ion-toolbar>
+      </ion-header>
+
+      <ion-content class="ion-padding">
+
+        <form #formulario="ngForm" (ngSubmit)="onSubmitTemplate()">
+          <ion-list>
+            <ion-list-header>
+              <ion-label>
+                Formulario templario: Valid
+                <span [ngClass]="{
+                'green':formulario.valid,
+                'rojo':formulario.invalid
+                }">{{formulario.valid}}</span>
+              </ion-label>
+            </ion-list-header>
+
+            <ion-item>
+              <ion-input type="text"
+                         name="nombre"
+                         [(ngModel)]="usuario.nombre"
+                         [minlength]="4"
+                         errorText="Mínimo 4 caracteres"
+                         label="Nombre"
+                         labelPlacement="floating"
+                         [required]="true"></ion-input>
+            </ion-item>
+
+            <ion-item>
+              <ion-input type="email"
+                         name="email"
+                         [(ngModel)]="usuario.email"
+                         pattern="^([A-Za-z0-9\.]+)@([A-Za-z0-9]+)\.([A-Za-z]{2,5})$"
+                         errorText="Tiene que ser un email válido a@a.co"
+                         label="Email"
+                         labelPlacement="floating"
+                         [required]="true"></ion-input>
+            </ion-item>
+
+            <ion-item>
+              <ion-input type="text"
+                         name="ciudad"
+                         [(ngModel)]="usuario.ciudad"
+                         [minlength]="2"
+                         errorText="Mínimo 2 caracteres"
+                         label="Ciudad"
+                         labelPlacement="floating"
+                         [required]="true"></ion-input>
+            </ion-item>
+          </ion-list>
+          <ion-button expand="block" shape="round" color="success"
+                      type="submit" >Enviar</ion-button>
+        </form>
+
+      </ion-content>
+    </ng-template>
+  </ion-modal>
+</ion-content>

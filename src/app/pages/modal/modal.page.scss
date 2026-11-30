@@ -1,0 +1,15 @@
+.red{
+  color: var(--ion-color-danger);
+}
+
+.green{
+  color: var(--ion-color-success);
+}
+
+ion-modal{
+  --width: 90%;
+  --height: 70vh;
+  --border-radius: 15px;
+  --background: var(--ion-color-light);
+  --backdrop-opacity: 0.7;
+}
