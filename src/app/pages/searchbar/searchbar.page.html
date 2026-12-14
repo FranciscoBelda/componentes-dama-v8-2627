@@ -1,0 +1,47 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar color="secondary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">Search Bar</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="moviesOn()? moviesOn.set(false):moviesOn.set(true)">
+        <ion-icon name="power"></ion-icon>
+      </ion-button>
+      <ion-menu-toggle menu="primer-menu">
+        <ion-avatar>
+          <img src="/assets/images/logo-menu.png" alt="logo">
+        </ion-avatar>
+      </ion-menu-toggle>
+    </ion-buttons>
+  </ion-toolbar>
+  <ion-searchbar [animated]="true" (ionInput)="buscar($event)"></ion-searchbar>
+</ion-header>
+
+
+<ion-content class="ion-padding">
+
+  <ion-list>
+    @if (!moviesOn()) {
+      @for (album of albums() | filtro: textoBuscar(): 'title'; track album.id) {
+        <ion-item>
+          {{ album.title }}
+        </ion-item>
+      }
+    } @else {
+      @for (movie of movies(); track movie._id){
+        <ion-item>
+          <ion-avatar slot="start">
+            <img [src]="movie.poster" [alt]="movie.title" loading="lazy">
+          </ion-avatar>
+          <ion-label>
+            {{movie.title}}
+          <p>{{movie.plot}}</p>
+          </ion-label>
+          <ion-badge slot="end" color="secondary">{{movie.imdb.rating}}</ion-badge>
+        </ion-item>
+      }
+    }
+  </ion-list>
+
+</ion-content>

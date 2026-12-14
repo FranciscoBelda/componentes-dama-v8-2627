@@ -1,0 +1,58 @@
+<app-header [titulo]="title()" />
+
+<ion-content >
+
+  <ion-item>
+    <ion-label>Multiple</ion-label>
+    <ion-checkbox labelPlacement="start" mode="ios" slot="end" color="success"
+                  (ionChange)="multiple()?multiple.set(false): multiple.set(true)" [value]="multiple()"></ion-checkbox>
+  </ion-item>
+
+  <ion-item>
+    <ion-input #input label="Item Text Field" labelPlacement="floating"
+               [value]="itemTextField()" (ionChange)="itemTextField.set(input.value)"></ion-input>
+  </ion-item>
+
+  <ion-item id="modal">
+    <ion-label>Select User</ion-label>
+    @if (selected().length){
+      <div>
+        @for (item of selected(); track item){
+          <span>
+            {{leaf(item)}}{{$last ? '.':', '}}
+          </span>
+        }
+      </div>
+    } @else {
+      Select
+    }
+  </ion-item>
+
+  <ion-modal #modal trigger="modal">
+    <ng-template>
+      <ion-header>
+        <ion-toolbar color="primary">
+          <ion-buttons slot="start">
+            <ion-button (click)="modal.dismiss()">Cancel</ion-button>
+          </ion-buttons>
+          <ion-buttons slot="end">
+            <ion-button (click)="modal.dismiss()">Confirm</ion-button>
+          </ion-buttons>
+          <ion-title class="ion-text-center">{{title()}}</ion-title>
+        </ion-toolbar>
+        <ion-toolbar>
+          <ion-searchbar (ionClear)="clear()" (ionInput)="filter($event)"></ion-searchbar>
+        </ion-toolbar>
+      </ion-header>
+      <ion-content>
+        @for (item of filtered(); track $index){
+          <ion-item (click)="itemSelected(item)">
+            <ion-checkbox slot="start" labelPlacement="end" (ionChange)="item.selected = true" [value]="item.selected"></ion-checkbox>
+            <ion-label>{{leaf(item)}}</ion-label>
+          </ion-item>
+        }
+      </ion-content>
+    </ng-template>
+  </ion-modal>
+
+</ion-content>

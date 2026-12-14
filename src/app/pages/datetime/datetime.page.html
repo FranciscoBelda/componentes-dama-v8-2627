@@ -1,0 +1,50 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar color="secondary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">Datetime</ion-title>
+    <ion-buttons slot="end">
+      <ion-menu-toggle menu="primer-menu">
+        <ion-avatar>
+          <img src="/assets/images/logo-menu.png" alt="logo">
+        </ion-avatar>
+      </ion-menu-toggle>
+    </ion-buttons>
+  </ion-toolbar>
+  <ion-toolbar>
+    <ion-segment #segment
+                 (ionChange)="selectedMode.set(segment.value)"
+                 [value]="selectedMode()"
+                 [scrollable]="true">
+      @for (mode of modes; track mode){
+        <ion-segment-button [value]="mode">
+          <ion-label>{{mode}}</ion-label>
+        </ion-segment-button>
+      }
+    </ion-segment>
+  </ion-toolbar>
+</ion-header>
+
+
+<ion-content class="ion-padding">
+
+  <ion-item>
+    <ion-label>Date Select</ion-label>
+    <ion-text slot="end">{{formattedString()}}</ion-text>
+  </ion-item>
+
+
+        <ion-datetime #datetime
+                      [presentation]="selectedMode()"
+                      size="cover"
+                      [firstDayOfWeek]="1"
+                      [multiple]="true"
+                      [highlightedDates]="highleghtedDates"
+                      (ionChange)="dateChanged(datetime.value)"
+                      [showDefaultButtons]="true"
+                      [value]="dateValue()"></ion-datetime>
+
+
+
+</ion-content>
