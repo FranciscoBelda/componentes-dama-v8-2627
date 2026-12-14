@@ -78,5 +78,20 @@
     "nombre": "Popover",
     "icon": "flame",
     "ruta": "/popover"
+  },
+  {
+    "nombre": "Search Bar",
+    "icon": "search",
+    "ruta": "/searchbar"
+  },
+  {
+    "nombre": "Searchable Select",
+    "icon": "search-outline",
+    "ruta": "/searchable-select"
+  },
+  {
+    "nombre": "Datetime",
+    "icon": "calendar-number",
+    "ruta": "/datetime"
   }
 ]

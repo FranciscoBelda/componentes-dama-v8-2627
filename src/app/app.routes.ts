@@ -96,5 +96,17 @@ export const routes: Routes = [
     path: 'popover-data',
     loadComponent: () => import('./pages/popover-data/popover-data.page').then( m => m.PopoverDataPage)
   },
+  {
+    path: 'searchbar',
+    loadComponent: () => import('./pages/searchbar/searchbar.page').then( m => m.SearchbarPage)
+  },
+  {
+    path: 'searchable-select',
+    loadComponent: () => import('./pages/searchable-select/searchable-select.page').then( m => m.SearchableSelectPage)
+  },
+  {
+    path: 'datetime',
+    loadComponent: () => import('./pages/datetime/datetime.page').then( m => m.DatetimePage)
+  },
 
 ];

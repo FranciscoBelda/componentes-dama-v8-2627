@@ -5,13 +5,13 @@ import {addIcons} from "ionicons";
 import {
   albums,
   americanFootball, arrowDownCircleOutline,
-  beaker,
+  beaker, calendarNumber,
   car,
   card, cog,
   ellipsisHorizontalOutline, flame,
   grid, infinite, infiniteOutline, layersOutline,
   list,
-  logoAppleAppstore, phonePortrait
+  logoAppleAppstore, phonePortrait, search, searchOutline
 } from "ionicons/icons";
 import {register} from "swiper/element/bundle";
 register();
@@ -27,6 +27,6 @@ export class AppComponent {
     addIcons({card, car, albums, beaker, americanFootball,
       logoAppleAppstore, grid,ellipsisHorizontalOutline,
     list, infinite, infiniteOutline, phonePortrait, cog, arrowDownCircleOutline,
-    layersOutline, flame});
+    layersOutline, flame, search, searchOutline, calendarNumber});
   }
 }

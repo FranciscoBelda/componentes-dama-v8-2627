@@ -1,8 +1,8 @@
 {
   "name": "02-componentes-dama",
-  "version": "0.0.1",
-  "author": "Ionic Framework",
-  "homepage": "https://ionicframework.com/",
+  "version": "1.0.0",
+  "author": "Francisco Belda",
+  "homepage": "https://www.youtube.com/@franciscobelda",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -26,6 +26,7 @@
     "@capacitor/status-bar": "8.0.3",
     "@ionic/angular": "^9.0.0",
     "animate.css": "^4.1.1",
+    "date-fns": "^4.4.0",
     "ionicons": "^8.1.0",
     "rxjs": "~7.8.0",
     "swiper": "^14.3.0",

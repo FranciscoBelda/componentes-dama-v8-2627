@@ -6,7 +6,9 @@ export const environment = {
   production: false,
   apiKey: '6a9954c562acf2cc4a9b2b0b9648e899',
   baseUrl: 'https://api.themoviedb.org/3',
-  images: 'http://image.tmdb.org/t/p'
+  images: 'http://image.tmdb.org/t/p',
+  urlMovieSearch: 'https://backend-movies-amber.vercel.app/api/v1/movies',
+  urlRandomUsers: 'https://randomuser.me/api?results=100&seed=DigitechFP'
 };
 
 /*
